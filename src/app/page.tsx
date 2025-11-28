@@ -5,9 +5,29 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Heart, BookOpen, Smile, Gift, Star, Sparkles, DogIcon as Dog, Users, Menu, X } from "lucide-react";
 import Image from "next/image";
+import Script from "next/script";
 
 export default function HomePage() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
+  // Structured data for SEO
+  const bookStructuredData = {
+    "@context": "https://schema.org",
+    "@type": "Book",
+    "name": "Hundedagene",
+    "author": {
+      "@type": "Person",
+      "name": "Reidun Kristine Vålberg"
+    },
+    "description": "Er det mulig å bli lykkeligere med en hund enn med en mann? Hundedagene er en varm og humoristisk feelgood-roman om Andrine – snart peppermø, håpløs romantiker og litt for komfortabel på jenterommet hos mamma og pappa – og den lille hunden Pysa, som snur livet hennes på hodet.",
+    "genre": "Feelgood-roman",
+    "inLanguage": "no",
+    "image": "https://ugc.same-assets.com/Lfj83MUQ17whcGoHpzVqybDGBgsZSbGS.jpeg",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Forfatterskolen"
+    }
+  };
 
   const scrollToSection = (id: string) => {
     const element = document.getElementById(id);
@@ -21,8 +41,16 @@ export default function HomePage() {
   };
 
   return (
-    <div className="min-h-screen bg-white">
-      {/* 1. STICKY TOPPMENY */}
+    <>
+      {/* Structured Data for SEO */}
+      <Script
+        id="book-structured-data"
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(bookStructuredData) }}
+      />
+
+      <div className="min-h-screen bg-white">
+        {/* 1. STICKY TOPPMENY */}
       <nav className="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-border">
         <div className="max-w-7xl mx-auto px-6 py-4">
           <div className="flex items-center justify-between">
@@ -565,6 +593,7 @@ export default function HomePage() {
           </div>
         </div>
       </footer>
-    </div>
+      </div>
+    </>
   );
 }

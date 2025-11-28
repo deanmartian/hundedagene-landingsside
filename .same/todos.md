@@ -33,6 +33,13 @@
 - [x] Sjekk tablet
 - [x] Lag versjon 1
 - [x] Lag versjon 2
+- [x] Lag versjon 12 (Forfatterskolen logo oppdatering)
+
+## Git & GitHub
+- [x] Initial commit
+- [x] Opprett GitHub repository
+- [x] Push til GitHub
+- [x] Commit og push logo-oppdatering
 
 ## Ferdige funksjoner ✅
 - Moderne, responsiv landingsside med alle 10 seksjoner
@@ -42,3 +49,5 @@
 - Konverteringsfokuserte CTA-knapper strategisk plassert
 - Subtile animasjoner
 - Alt innhold på norsk (bokmål)
+- Forfatterskolen logo i footer
+- Faktiske bilder for bokcover og forfatterportrett
