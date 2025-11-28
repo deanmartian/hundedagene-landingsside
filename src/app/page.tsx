@@ -523,9 +523,13 @@ export default function HomePage() {
             </div>
 
             <div className="flex flex-col items-center justify-center">
-              <div className="w-24 h-12 bg-muted rounded flex items-center justify-center text-xs text-muted-foreground">
-                Forlag logo
-              </div>
+              <Image
+                src="https://ugc.same-assets.com/p3cHLFr12DGCF1efjEQ7SjMYxYGSPsH7.png"
+                alt="Forfatterskolen"
+                width={200}
+                height={80}
+                className="opacity-80 hover:opacity-100 transition-opacity"
+              />
             </div>
 
             <div className="flex flex-col md:items-end gap-3">
@@ -544,6 +548,20 @@ export default function HomePage() {
                 © 2025 Reidun Kristine Vålberg. Alle rettigheter forbeholdt.
               </p>
             </div>
+          </div>
+
+          {/* Laget av kreditt */}
+          <div className="mt-8 pt-6 border-t border-border text-center">
+            <p className="text-sm text-muted-foreground">
+              Laget av{" "}
+              <a
+                href="mailto:sven.inge@forfatterskolen.no"
+                className="text-primary hover:underline font-medium"
+              >
+                Sven Inge Henningsen
+              </a>
+              {" "}- Forfatterskolen
+            </p>
           </div>
         </div>
       </footer>
