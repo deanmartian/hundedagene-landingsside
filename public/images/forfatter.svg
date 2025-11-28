@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="authorBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#DBEAFE;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#BFDBFE;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FED7AA;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="faceGradient">
+      <stop offset="0%" style="stop-color:#FED7AA;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FDBA74;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <circle cx="200" cy="200" r="200" fill="url(#authorBg)"/>
+
+  <!-- Decorative books in background -->
+  <rect x="40" y="280" width="30" height="40" fill="#3B82F6" opacity="0.3" rx="3"/>
+  <rect x="330" y="270" width="24" height="50" fill="#FB923C" opacity="0.3" rx="3"/>
+
+  <!-- Hair back -->
+  <ellipse cx="200" cy="150" rx="70" ry="60" fill="#8B5A3C"/>
+
+  <!-- Head -->
+  <circle cx="200" cy="170" r="55" fill="url(#faceGradient)"/>
+
+  <!-- Hair front -->
+  <path d="M 130 150 Q 150 120, 200 130 Q 250 120, 270 150" fill="#8B5A3C"/>
+  <ellipse cx="200" cy="140" rx="65" ry="45" fill="#8B5A3C"/>
+
+  <!-- Eyes -->
+  <circle cx="180" cy="165" r="5" fill="#1E3A8A"/>
+  <circle cx="220" cy="165" r="5" fill="#1E3A8A"/>
+
+  <!-- Smile -->
+  <path d="M 175 185 Q 200 195, 225 185" stroke="#8B5A3C" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+  <!-- Shoulders/clothing -->
+  <ellipse cx="200" cy="300" rx="100" ry="80" fill="#374151"/>
+
+  <!-- Neckline -->
+  <path d="M 150 240 Q 200 250, 250 240" stroke="#1F2937" stroke-width="2" fill="none"/>
+
+  <!-- Book being held -->
+  <rect x="160" y="260" width="80" height="50" fill="#3B82F6" rx="4"/>
+  <line x1="200" y1="260" x2="200" y2="310" stroke="#DBEAFE" stroke-width="2"/>
+  <rect x="165" y="265" width="70" height="40" fill="#60A5FA" opacity="0.3" rx="2"/>
+
+  <!-- Pen detail -->
+  <line x1="140" y1="240" x2="150" y2="230" stroke="#FB923C" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="137" cy="243" r="4" fill="#FB923C"/>
+
+  <!-- Decorative sparkles -->
+  <g fill="#FBBF24" opacity="0.6">
+    <circle cx="80" cy="100" r="3"/>
+    <circle cx="90" cy="120" r="2"/>
+    <circle cx="310" cy="110" r="3"/>
+    <circle cx="320" cy="130" r="2"/>
+  </g>
+</svg>
